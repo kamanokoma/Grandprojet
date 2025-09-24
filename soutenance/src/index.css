@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.page-background {
+  /* Un dégradé subtil pour un fond plus dynamique */
+  background: linear-gradient(135deg, #e9eefc 0%, #d5ddf8 100%);
+}

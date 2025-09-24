@@ -1,0 +1,28 @@
+# Fichier pour ignorer les dépendances et les variables d'environnement
+
+# Dépendances
+**/node_modules
+/.pnp
+.pnp.js
+
+# Fichiers de log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers d'environnement (NE JAMAIS PARTAGER LES SECRETS)
+.env*
+!.env.example
+
+# Dossiers de build
+**/build
+**/dist
+
+# Fichiers système
+.DS_Store
+
+# Fichiers de test
+/coverage
+
+# Fichiers de l'éditeur
+.vscode/
